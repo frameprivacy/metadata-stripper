@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Read and remove privacy-sensitive metadata (GPS, camera, author, XMP, IPTC) from JPEG, PNG, WebP, TIFF, PDF and HEIC bytes, without re-encoding. Zero dependencies, browser or Node.",
   "license": "MIT",
-  "author": "Frame <frameprivacy@proton.me>",
+  "author": "Frame Labs Inc. <frameprivacy@proton.me>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/frameprivacy/metadata-stripper.git"
